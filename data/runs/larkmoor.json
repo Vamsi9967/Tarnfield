@@ -1,0 +1,2047 @@
+{
+  "recordedAt": "2026-12-31T07:58:25.067Z",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "note": "A real run of all five agents on the documents in sample-files/. Not sample data.",
+  "totals": {
+    "seconds": 19.1,
+    "inputTokens": 10258,
+    "outputTokens": 3721,
+    "modelCalls": 5
+  },
+  "email": {
+    "from": "Dan Hollis <dan@hollisreed.example>",
+    "subject": "New submission: Larkmoor Hotel Group",
+    "date": "Tue, 29 Dec 2026 09:12:00 -0500",
+    "body": "Hi team,\nHere's a new submission for Larkmoor Hotel Group, who run hotels in Ohio. They're looking for property and general liability cover, starting January 4.\nThe application form, the locations and the claims history are attached. Call me if you need anything else.\nDan Hollis\nHollis Reed"
+  },
+  "replyEmail": {
+    "from": "Dan Hollis <dan.hollis@hollisreed.example>",
+    "subject": "Re: Larkmoor Hotel Group submission",
+    "date": "Tue, 29 Dec 2026 09:14:00 -0500",
+    "body": "Hi Priya,\nThanks for coming back to me so quickly. Two things.\nThe claims history was short a year. Coldwater Mutual left 2022 out by mistake\nwhen they prepared it. I have asked them to redo it and the corrected copy is\nattached. 2022 had one claim, a burst pipe at the Toledo hotel, settled at\n$47,000. That takes the five year total to four claims and $259,000.\nOn the locations, fourteen is right. The application form was filled in before\nLarkmoor took on 412 Marlow Street in Dayton and 7 Harbour Row in Sandusky.\nThe schedule I sent is the current one. Apologies for the confusion.\nCover is still needed for January 4, so anything you can do on timing would be\nappreciated.\nBest,\nDan Hollis\nHollis Reed"
+  },
+  "documents": [
+    {
+      "doc": "Covering note",
+      "type": "email",
+      "pageCount": null,
+      "rowCount": null,
+      "pieces": [
+        {
+          "label": "Covering note",
+          "kind": "email",
+          "page": null,
+          "row": null,
+          "text": "From: Dan Hollis <dan@hollisreed.example>\nTo: Tarnfield submissions <submissions@tarnfield.example>\nDate: Tue, 29 Dec 2026 09:12:00 -0500\nSubject: New submission: Larkmoor Hotel Group\n\nHi team,\nHere's a new submission for Larkmoor Hotel Group, who run hotels in Ohio. They're looking for property and general liability cover, starting January 4.\nThe application form, the locations and the claims history are attached. Call me if you need anything else.\nDan Hollis\nHollis Reed"
+        }
+      ]
+    },
+    {
+      "doc": "Application form",
+      "type": "pdf",
+      "pageCount": 6,
+      "rowCount": null,
+      "pieces": [
+        {
+          "label": "Application form, page 1",
+          "kind": "page",
+          "page": 1,
+          "row": null,
+          "text": "Larkmoor Hotel Group, application form | Sample document. All names and details are made up. Page 1 of 6\nCommercial Insurance Application\nProperty and general liability\nSubmitted by Hollis Reed, insurance brokers\nBroker contact Dan Hollis\nSubmitted to Tarnfield, commercial underwriting\nDate completed December 18, 2026\nHow this form is set out\nSection Page\n1. About the business 2\n2. Locations 3\n3. How the hotels are run 4\n4. Cover wanted 5\n5. Declaration and signature 6\nDocuments sent with this form\nSchedule of locations and values (spreadsheet)\nClaims history (PDF)\nBefore you sign\nAnswer every question as fully as you can. If something changes after you sign, tell your broker so the insurer\nhas the right information."
+        },
+        {
+          "label": "Application form, page 2",
+          "kind": "page",
+          "page": 2,
+          "row": null,
+          "text": "Larkmoor Hotel Group, application form | Sample document. All names and details are made up. Page 2 of 6\n1. About the business\nBusiness name Larkmoor Hotel Group\nType of business Hotels\nYears trading 31\nNumber of locations 12\nEmployees 640\nHead office 1 Prospect Square, Cleveland, Ohio\nPerson completing this form Grace Larkin, Finance Director\nPhone (216) 555-0142\nEmail grace.larkin@larkmoor.example\nWhat the business does\nLarkmoor owns and runs hotels in Ohio for business and leisure guests. Most hotels have a restaurant or\nbreakfast kitchen on site. The group owns all of its buildings."
+        },
+        {
+          "label": "Application form, page 3",
+          "kind": "page",
+          "page": 3,
+          "row": null,
+          "text": "Larkmoor Hotel Group, application form | Sample document. All names and details are made up. Page 3 of 6\n2. Locations\nList every location to be insured. Values are in the attached spreadsheet.\nNo. Address State\n1 5 Millrace Street, Columbus Ohio\n2 230 Ferncliff Avenue, Cincinnati Ohio\n3 61 Lantern Lane, Dublin Ohio\n4 1 Prospect Square, Cleveland Ohio\n5 17 Weaver Street, Akron Ohio\n6 340 Pinehurst Road, Mason Ohio\n7 9 Exchange Row, Cleveland Ohio\n8 75 Towpath Road, Canton Ohio\n9 128 Granary Street, Toledo Ohio\n10 46 Holloway Drive, Columbus Ohio\n11 88 Kettle Road, Akron Ohio\n12 19 Orchard Way, Toledo Ohio\nTotal number of locations 12"
+        },
+        {
+          "label": "Application form, page 4",
+          "kind": "page",
+          "page": 4,
+          "row": null,
+          "text": "Larkmoor Hotel Group, application form | Sample document. All names and details are made up. Page 4 of 6\n3. How the hotels are run\nHotels with a commercial kitchen 11\nHotels with a swimming pool 6\nAre sprinklers fitted? Yes, at every location\nAre fire alarms monitored? Yes, 24 hours a day\nIs there a night manager on site? Yes, at every location\nAre kitchen extraction ducts cleaned by a\ncontractor? Yes, every six months\nAny building work planned in the next 12\nmonths? No\nSafety training\nAll staff have fire safety training when they join, and again every year. Kitchen staff also have training in putting\nout cooking oil fires."
+        },
+        {
+          "label": "Application form, page 5",
+          "kind": "page",
+          "page": 5,
+          "row": null,
+          "text": "Larkmoor Hotel Group, application form | Sample document. All names and details are made up. Page 5 of 6\n4. Cover wanted\nType of cover Property and general liability\nStart date January 4, 2027\nLength of cover 12 months\nProperty values See the attached spreadsheet\nGeneral liability limit $1,000,000 for each claim, $2,000,000 in total\nCurrent insurer Coldwater Mutual\nClaims\nAny claims in the last five years? Yes. See the attached claims history.\nHas any insurer refused cover or cancelled a\npolicy? No"
+        },
+        {
+          "label": "Application form, page 6",
+          "kind": "page",
+          "page": 6,
+          "row": null,
+          "text": "Larkmoor Hotel Group, application form | Sample document. All names and details are made up. Page 6 of 6\n5. Declaration and signature\nI have checked the answers on this form. To the best of my knowledge they are true and complete. I\nunderstand that the insurer will use them to decide whether to offer cover.\nSigned Grace Larkin\nName Grace Larkin\nPosition Finance Director, Larkmoor Hotel Group\nDate December 18, 2026\nBroker\nName Dan Hollis\nFirm Hollis Reed\nEmail dan@hollisreed.example"
+        }
+      ]
+    },
+    {
+      "doc": "Spreadsheet",
+      "type": "xlsx",
+      "pageCount": null,
+      "rowCount": 16,
+      "pieces": [
+        {
+          "label": "Spreadsheet, row 1",
+          "kind": "row",
+          "page": null,
+          "row": 1,
+          "text": "A1 (Number): Number | B1 (Address): Address | C1 (State): State | D1 (Year built): Year built | E1 (Floors): Floors | F1 (Construction): Construction | G1 (Insured value ($)): Insured value ($) | H1 (Sprinklers): Sprinklers"
+        },
+        {
+          "label": "Spreadsheet, row 2",
+          "kind": "row",
+          "page": null,
+          "row": 2,
+          "text": "A2 (Number): 1 | B2 (Address): 5 Millrace Street, Columbus | C2 (State): Ohio | D2 (Year built): 2021 | E2 (Floors): 5 | F2 (Construction): Steel frame | G2 (Insured value ($)): 7200000 | H2 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 3",
+          "kind": "row",
+          "page": null,
+          "row": 3,
+          "text": "A3 (Number): 2 | B3 (Address): 230 Ferncliff Avenue, Cincinnati | C3 (State): Ohio | D3 (Year built): 2018 | E3 (Floors): 5 | F3 (Construction): Steel frame | G3 (Insured value ($)): 6800000 | H3 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 4",
+          "kind": "row",
+          "page": null,
+          "row": 4,
+          "text": "A4 (Number): 3 | B4 (Address): 61 Lantern Lane, Dublin | C4 (State): Ohio | D4 (Year built): 2017 | E4 (Floors): 4 | F4 (Construction): Concrete | G4 (Insured value ($)): 6100000 | H4 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 5",
+          "kind": "row",
+          "page": null,
+          "row": 5,
+          "text": "A5 (Number): 4 | B5 (Address): 1 Prospect Square, Cleveland | C5 (State): Ohio | D5 (Year built): 2014 | E5 (Floors): 8 | F5 (Construction): Steel frame | G5 (Insured value ($)): 8900000 | H5 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 6",
+          "kind": "row",
+          "page": null,
+          "row": 6,
+          "text": "A6 (Number): 5 | B6 (Address): 17 Weaver Street, Akron | C6 (State): Ohio | D6 (Year built): 2012 | E6 (Floors): 4 | F6 (Construction): Concrete | G6 (Insured value ($)): 5400000 | H6 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 7",
+          "kind": "row",
+          "page": null,
+          "row": 7,
+          "text": "A7 (Number): 6 | B7 (Address): 340 Pinehurst Road, Mason | C7 (State): Ohio | D7 (Year built): 2008 | E7 (Floors): 4 | F7 (Construction): Concrete | G7 (Insured value ($)): 5900000 | H7 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 8",
+          "kind": "row",
+          "page": null,
+          "row": 8,
+          "text": "A8 (Number): 7 | B8 (Address): 9 Exchange Row, Cleveland | C8 (State): Ohio | D8 (Year built): 2005 | E8 (Floors): 6 | F8 (Construction): Steel frame | G8 (Insured value ($)): 6400000 | H8 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 9",
+          "kind": "row",
+          "page": null,
+          "row": 9,
+          "text": "A9 (Number): 8 | B9 (Address): 75 Towpath Road, Canton | C9 (State): Ohio | D9 (Year built): 2004 | E9 (Floors): 3 | F9 (Construction): Concrete | G9 (Insured value ($)): 5200000 | H9 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 10",
+          "kind": "row",
+          "page": null,
+          "row": 10,
+          "text": "A10 (Number): 9 | B10 (Address): 128 Granary Street, Toledo | C10 (State): Ohio | D10 (Year built): 2000 | E10 (Floors): 4 | F10 (Construction): Concrete | G10 (Insured value ($)): 5600000 | H10 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 11",
+          "kind": "row",
+          "page": null,
+          "row": 11,
+          "text": "A11 (Number): 10 | B11 (Address): 46 Holloway Drive, Columbus | C11 (State): Ohio | D11 (Year built): 1997 | E11 (Floors): 4 | F11 (Construction): Concrete | G11 (Insured value ($)): 5300000 | H11 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 12",
+          "kind": "row",
+          "page": null,
+          "row": 12,
+          "text": "A12 (Number): 11 | B12 (Address): 88 Kettle Road, Akron | C12 (State): Ohio | D12 (Year built): 1995 | E12 (Floors): 3 | F12 (Construction): Masonry | G12 (Insured value ($)): 5100000 | H12 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 13",
+          "kind": "row",
+          "page": null,
+          "row": 13,
+          "text": "A13 (Number): 12 | B13 (Address): 19 Orchard Way, Toledo | C13 (State): Ohio | D13 (Year built): 1992 | E13 (Floors): 3 | F13 (Construction): Masonry | G13 (Insured value ($)): 4700000 | H13 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 14",
+          "kind": "row",
+          "page": null,
+          "row": 14,
+          "text": "A14 (Number): 13 | B14 (Address): 412 Marlow Street, Dayton | C14 (State): Ohio | D14 (Year built): 1966 | E14 (Floors): 4 | F14 (Construction): Masonry | G14 (Insured value ($)): 5800000 | H14 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 15",
+          "kind": "row",
+          "page": null,
+          "row": 15,
+          "text": "A15 (Number): 14 | B15 (Address): 7 Harbour Row, Sandusky | C15 (State): Ohio | D15 (Year built): 2011 | E15 (Floors): 4 | F15 (Construction): Concrete | G15 (Insured value ($)): 6200000 | H15 (Sprinklers): Yes"
+        },
+        {
+          "label": "Spreadsheet, row 16",
+          "kind": "row",
+          "page": null,
+          "row": 16,
+          "text": "A16 (Number): Total | G16 (Insured value ($)): 84600000"
+        },
+        {
+          "label": "Spreadsheet, column A",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Number — row 2: 1; row 3: 2; row 4: 3; row 5: 4; row 6: 5; row 7: 6; row 8: 7; row 9: 8; row 10: 9; row 11: 10; row 12: 11; row 13: 12; row 14: 13; row 15: 14; row 16: Total"
+        },
+        {
+          "label": "Spreadsheet, column B",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Address — row 2: 5 Millrace Street, Columbus; row 3: 230 Ferncliff Avenue, Cincinnati; row 4: 61 Lantern Lane, Dublin; row 5: 1 Prospect Square, Cleveland; row 6: 17 Weaver Street, Akron; row 7: 340 Pinehurst Road, Mason; row 8: 9 Exchange Row, Cleveland; row 9: 75 Towpath Road, Canton; row 10: 128 Granary Street, Toledo; row 11: 46 Holloway Drive, Columbus; row 12: 88 Kettle Road, Akron; row 13: 19 Orchard Way, Toledo; row 14: 412 Marlow Street, Dayton; row 15: 7 Harbour Row, Sandusky"
+        },
+        {
+          "label": "Spreadsheet, column C",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "State — row 2: Ohio; row 3: Ohio; row 4: Ohio; row 5: Ohio; row 6: Ohio; row 7: Ohio; row 8: Ohio; row 9: Ohio; row 10: Ohio; row 11: Ohio; row 12: Ohio; row 13: Ohio; row 14: Ohio; row 15: Ohio"
+        },
+        {
+          "label": "Spreadsheet, column D",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Year built — row 2: 2021; row 3: 2018; row 4: 2017; row 5: 2014; row 6: 2012; row 7: 2008; row 8: 2005; row 9: 2004; row 10: 2000; row 11: 1997; row 12: 1995; row 13: 1992; row 14: 1966; row 15: 2011"
+        },
+        {
+          "label": "Spreadsheet, column E",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Floors — row 2: 5; row 3: 5; row 4: 4; row 5: 8; row 6: 4; row 7: 4; row 8: 6; row 9: 3; row 10: 4; row 11: 4; row 12: 3; row 13: 3; row 14: 4; row 15: 4"
+        },
+        {
+          "label": "Spreadsheet, column F",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Construction — row 2: Steel frame; row 3: Steel frame; row 4: Concrete; row 5: Steel frame; row 6: Concrete; row 7: Concrete; row 8: Steel frame; row 9: Concrete; row 10: Concrete; row 11: Concrete; row 12: Masonry; row 13: Masonry; row 14: Masonry; row 15: Concrete"
+        },
+        {
+          "label": "Spreadsheet, column G",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Insured value ($) — row 2: 7200000; row 3: 6800000; row 4: 6100000; row 5: 8900000; row 6: 5400000; row 7: 5900000; row 8: 6400000; row 9: 5200000; row 10: 5600000; row 11: 5300000; row 12: 5100000; row 13: 4700000; row 14: 5800000; row 15: 6200000; row 16: 84600000"
+        },
+        {
+          "label": "Spreadsheet, column H",
+          "kind": "column",
+          "page": null,
+          "row": null,
+          "text": "Sprinklers — row 2: Yes; row 3: Yes; row 4: Yes; row 5: Yes; row 6: Yes; row 7: Yes; row 8: Yes; row 9: Yes; row 10: Yes; row 11: Yes; row 12: Yes; row 13: Yes; row 14: Yes; row 15: Yes"
+        }
+      ]
+    },
+    {
+      "doc": "Claims history",
+      "type": "pdf",
+      "pageCount": 2,
+      "rowCount": null,
+      "pieces": [
+        {
+          "label": "Claims history, page 1",
+          "kind": "page",
+          "page": 1,
+          "row": null,
+          "text": "Larkmoor Hotel Group, claims history | Sample document. All names and details are made up. Page 1 of 2\nClaims history\nPrepared by Coldwater Mutual on December 14, 2026\nInsured Larkmoor Hotel Group\nCover Property and general liability\nClaims by year\nYear Number of claims Type Paid\n2021 1 Storm damage $32,000\n2023 0 None $0\n2024 1 Kitchen fire $168,000\n2025 1 Guest injury $12,000\nTotal number of claims listed 3\nTotal paid on claims listed $212,000\nOpen claims None"
+        },
+        {
+          "label": "Claims history, page 2",
+          "kind": "page",
+          "page": 2,
+          "row": null,
+          "text": "Larkmoor Hotel Group, claims history | Sample document. All names and details are made up. Page 2 of 2\nClaim details\nKitchen fire, 2024\nDate March 9, 2024\nLocation 230 Ferncliff Avenue, Cincinnati\nWhat happened A fire started in a deep fryer. The sprinklers put it out. The kitchen\nwas closed for five weeks.\nPaid $168,000\nStatus Closed\nStorm damage, 2021\nDate June 18, 2021\nLocation 128 Granary Street, Toledo\nWhat happened High winds lifted part of the roof covering. Rain damaged four\nrooms.\nPaid $32,000\nStatus Closed\nGuest injury, 2025\nDate August 2, 2025\nLocation 61 Lantern Lane, Dublin\nWhat happened A guest slipped beside the pool and injured a wrist.\nPaid $12,000\nStatus Closed"
+        }
+      ]
+    }
+  ],
+  "replyDocuments": [
+    {
+      "doc": "Covering note",
+      "type": "email",
+      "pageCount": null,
+      "rowCount": null,
+      "pieces": [
+        {
+          "label": "Covering note",
+          "kind": "email",
+          "page": null,
+          "row": null,
+          "text": "From: Dan Hollis <dan.hollis@hollisreed.example>\nTo: submissions@tarnfield.example\nDate: Tue, 29 Dec 2026 09:14:00 -0500\nSubject: Re: Larkmoor Hotel Group submission\n\nHi Priya,\nThanks for coming back to me so quickly. Two things.\nThe claims history was short a year. Coldwater Mutual left 2022 out by mistake\nwhen they prepared it. I have asked them to redo it and the corrected copy is\nattached. 2022 had one claim, a burst pipe at the Toledo hotel, settled at\n$47,000. That takes the five year total to four claims and $259,000.\nOn the locations, fourteen is right. The application form was filled in before\nLarkmoor took on 412 Marlow Street in Dayton and 7 Harbour Row in Sandusky.\nThe schedule I sent is the current one. Apologies for the confusion.\nCover is still needed for January 4, so anything you can do on timing would be\nappreciated.\nBest,\nDan Hollis\nHollis Reed"
+        }
+      ]
+    },
+    {
+      "doc": "Claims history (revised)",
+      "type": "pdf",
+      "pageCount": 1,
+      "rowCount": null,
+      "pieces": [
+        {
+          "label": "Claims history (revised), page 1",
+          "kind": "page",
+          "page": 1,
+          "row": null,
+          "text": "Larkmoor Hotel Group, claims history (revised) | Sample document. All names and details are made up. Page 1 of 1\nClaims history\nPrepared by Coldwater Mutual on December 29, 2026\nReplaces the history dated December 14, 2026, which left out 2022 in error.\nInsured Larkmoor Hotel Group\nCover Property and general liability\nClaims by year\nYear Number of claims Type Paid\n2021 1 Storm damage $32,000\n2022 1 Burst pipe $47,000\n2023 0 None $0\n2024 1 Kitchen fire $168,000\n2025 1 Guest injury $12,000\nTotal number of claims listed 4\nTotal paid $259,000\nDetail\n2021 Storm damage at 1 Prospect Square, Cleveland. Roof and signage. Settled.\n2022 Burst pipe at 128 Granary Street, Toledo. Water damage to two floors. Settled.\n2024 Kitchen fire at 5 Millrace Street, Columbus. Extraction unit. Settled.\n2025 Guest injury at 61 Lantern Lane, Dublin. Slip in reception. Settled."
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "row": 2,
+      "address": "5 Millrace Street, Columbus",
+      "state": "Ohio",
+      "built": 2021,
+      "value": 7200000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 3,
+      "address": "230 Ferncliff Avenue, Cincinnati",
+      "state": "Ohio",
+      "built": 2018,
+      "value": 6800000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 4,
+      "address": "61 Lantern Lane, Dublin",
+      "state": "Ohio",
+      "built": 2017,
+      "value": 6100000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 5,
+      "address": "1 Prospect Square, Cleveland",
+      "state": "Ohio",
+      "built": 2014,
+      "value": 8900000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 6,
+      "address": "17 Weaver Street, Akron",
+      "state": "Ohio",
+      "built": 2012,
+      "value": 5400000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 7,
+      "address": "340 Pinehurst Road, Mason",
+      "state": "Ohio",
+      "built": 2008,
+      "value": 5900000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 8,
+      "address": "9 Exchange Row, Cleveland",
+      "state": "Ohio",
+      "built": 2005,
+      "value": 6400000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 9,
+      "address": "75 Towpath Road, Canton",
+      "state": "Ohio",
+      "built": 2004,
+      "value": 5200000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 10,
+      "address": "128 Granary Street, Toledo",
+      "state": "Ohio",
+      "built": 2000,
+      "value": 5600000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 11,
+      "address": "46 Holloway Drive, Columbus",
+      "state": "Ohio",
+      "built": 1997,
+      "value": 5300000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 12,
+      "address": "88 Kettle Road, Akron",
+      "state": "Ohio",
+      "built": 1995,
+      "value": 5100000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 13,
+      "address": "19 Orchard Way, Toledo",
+      "state": "Ohio",
+      "built": 1992,
+      "value": 4700000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 14,
+      "address": "412 Marlow Street, Dayton",
+      "state": "Ohio",
+      "built": 1966,
+      "value": 5800000,
+      "sprinkler": "Yes"
+    },
+    {
+      "row": 15,
+      "address": "7 Harbour Row, Sandusky",
+      "state": "Ohio",
+      "built": 2011,
+      "value": 6200000,
+      "sprinkler": "Yes"
+    }
+  ],
+  "claims": {
+    "before": {
+      "required": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "present": [
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "missing": [
+        2022
+      ],
+      "count": 3,
+      "paid": 212000,
+      "source": "Claims history, page 1",
+      "rows": [
+        {
+          "year": 2021,
+          "count": 1,
+          "paid": 32000,
+          "source": "Claims history, page 1"
+        },
+        {
+          "year": 2023,
+          "count": 0,
+          "paid": 0,
+          "source": "Claims history, page 1"
+        },
+        {
+          "year": 2024,
+          "count": 1,
+          "paid": 168000,
+          "source": "Claims history, page 1"
+        },
+        {
+          "year": 2025,
+          "count": 1,
+          "paid": 12000,
+          "source": "Claims history, page 1"
+        }
+      ]
+    },
+    "after": {
+      "required": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "present": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "missing": [],
+      "count": 4,
+      "paid": 259000,
+      "source": "Claims history (revised), page 1",
+      "rows": [
+        {
+          "year": 2021,
+          "count": 1,
+          "paid": 32000,
+          "source": "Claims history (revised), page 1"
+        },
+        {
+          "year": 2022,
+          "count": 1,
+          "paid": 47000,
+          "source": "Claims history (revised), page 1"
+        },
+        {
+          "year": 2023,
+          "count": 0,
+          "paid": 0,
+          "source": "Claims history (revised), page 1"
+        },
+        {
+          "year": 2024,
+          "count": 1,
+          "paid": 168000,
+          "source": "Claims history (revised), page 1"
+        },
+        {
+          "year": 2025,
+          "count": 1,
+          "paid": 12000,
+          "source": "Claims history (revised), page 1"
+        }
+      ]
+    }
+  },
+  "beforeReply": {
+    "reader": {
+      "kind": "New submission",
+      "kindReason": "The covering note states it is a new submission for Larkmoor Hotel Group and includes the application form and claims history.",
+      "facts": [
+        {
+          "id": "locations_listed",
+          "name": "Locations listed in the schedule",
+          "value": "14",
+          "source": "Spreadsheet, column B",
+          "basis": "Counted every row with an address: rows 2 to 15.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "oldest_building",
+          "name": "Oldest building",
+          "value": "412 Marlow Street, Dayton. Built 1966, so it is 60 years old.",
+          "source": "Spreadsheet, row 14",
+          "basis": "Compared the year built in every row. 2026 minus 1966 is 60.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "newest_building",
+          "name": "Newest building",
+          "value": "5 Millrace Street, Columbus. Built 2021.",
+          "source": "Spreadsheet, row 2",
+          "basis": "Compared the year built in every row.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "value_added_up",
+          "name": "Insured values added up",
+          "value": "$84,600,000",
+          "source": "Spreadsheet, column G",
+          "basis": "Added the insured value in rows 2 to 15.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "value_stated",
+          "name": "Total insured value, as the schedule states it",
+          "value": "$84,600,000",
+          "source": "Spreadsheet, row 16",
+          "basis": "Read from the total row.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "largest_building_value",
+          "name": "Largest insured value of one building",
+          "value": "$8,900,000, 1 Prospect Square, Cleveland",
+          "source": "Spreadsheet, row 5",
+          "basis": "Compared the insured value in every row.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "sprinklers",
+          "name": "Buildings with sprinklers",
+          "value": "All 14",
+          "source": "Spreadsheet, column H",
+          "basis": "Counted the rows marked yes in column H.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "business_name",
+          "name": "Business name",
+          "value": "Larkmoor Hotel Group",
+          "claimedValue": "Larkmoor Hotel Group",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "type_of_business",
+          "name": "Type of business",
+          "value": "Hotels",
+          "claimedValue": "Hotels",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "years_trading",
+          "name": "Years trading",
+          "value": "31",
+          "claimedValue": "31",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "number_of_employees",
+          "name": "Number of employees",
+          "value": "640",
+          "claimedValue": "640",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "number_of_locations_form",
+          "name": "Number of locations",
+          "value": "12",
+          "claimedValue": "12",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "number_of_locations_form_p3",
+          "name": "Number of locations",
+          "value": "12",
+          "claimedValue": "12",
+          "source": "Application form, page 3",
+          "claimedSource": "Application form, page 3",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "state_ohio",
+          "name": "State",
+          "value": "Ohio",
+          "claimedValue": "Ohio",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "total_insured_value_spreadsheet",
+          "name": "Total insured value",
+          "value": "84600000",
+          "claimedValue": "84600000",
+          "source": "Spreadsheet, row 16",
+          "claimedSource": "Spreadsheet, row 16",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "oldest_building_year",
+          "name": "The oldest building and the year it was built",
+          "value": "1966",
+          "claimedValue": "1966",
+          "source": "Spreadsheet, column D",
+          "claimedSource": "Spreadsheet, column D",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "newest_building_year",
+          "name": "The newest building",
+          "value": "2021",
+          "claimedValue": "2021",
+          "source": "Spreadsheet, column D",
+          "claimedSource": "Spreadsheet, column D",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "largest_insured_value",
+          "name": "The largest insured value of one building",
+          "value": "8900000",
+          "claimedValue": "8900000",
+          "source": "Spreadsheet, column G",
+          "claimedSource": "Spreadsheet, column G",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "buildings_have_sprinklers",
+          "name": "Whether buildings have sprinklers",
+          "value": "Yes, at every location",
+          "claimedValue": "Yes, at every location",
+          "source": "Application form, page 4",
+          "claimedSource": "Application form, page 4",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "commercial_kitchen_count",
+          "name": "How many have a commercial kitchen",
+          "value": "11",
+          "claimedValue": "11",
+          "source": "Application form, page 4",
+          "claimedSource": "Application form, page 4",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "swimming_pool_count",
+          "name": "How many have a swimming pool",
+          "value": "6",
+          "claimedValue": "6",
+          "source": "Application form, page 4",
+          "claimedSource": "Application form, page 4",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2021",
+          "name": "Claims, year by year",
+          "value": "1 Storm damage $32,000",
+          "claimedValue": "1 Storm damage $32,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2023",
+          "name": "Claims, year by year",
+          "value": "0 None $0",
+          "claimedValue": "0 None $0",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2024",
+          "name": "Claims, year by year",
+          "value": "1 Kitchen fire $168,000",
+          "claimedValue": "1 Kitchen fire $168,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2025",
+          "name": "Claims, year by year",
+          "value": "1 Guest injury $12,000",
+          "claimedValue": "1 Guest injury $12,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "total_paid_on_claims",
+          "name": "The total paid on claims",
+          "value": "$212,000",
+          "claimedValue": "$212,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "largest_claim",
+          "name": "The largest claim",
+          "value": "$168,000",
+          "claimedValue": "$168,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "type_of_cover_wanted",
+          "name": "The type of cover wanted",
+          "value": "Property and general liability",
+          "claimedValue": "Property and general liability",
+          "source": "Application form, page 5",
+          "claimedSource": "Application form, page 5",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "date_cover_starts",
+          "name": "The date cover starts",
+          "value": "January 4, 2027",
+          "claimedValue": "January 4, 2027",
+          "source": "Application form, page 5",
+          "claimedSource": "Application form, page 5",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "how_long_cover_runs",
+          "name": "How long cover runs for",
+          "value": "12 months",
+          "claimedValue": "12 months",
+          "source": "Application form, page 5",
+          "claimedSource": "Application form, page 5",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "form_signed",
+          "name": "Whether the form is signed, and by whom",
+          "value": "Grace Larkin",
+          "claimedValue": "Grace Larkin",
+          "source": "Application form, page 6",
+          "claimedSource": "Application form, page 6",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_firm",
+          "name": "The broker firm",
+          "value": "Hollis Reed",
+          "claimedValue": "Hollis Reed",
+          "source": "Application form, page 6",
+          "claimedSource": "Application form, page 6",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_contact",
+          "name": "The broker contact",
+          "value": "Dan Hollis",
+          "claimedValue": "Dan Hollis",
+          "source": "Application form, page 6",
+          "claimedSource": "Application form, page 6",
+          "checked": true,
+          "why": null
+        }
+      ],
+      "readFacts": [
+        {
+          "id": "business_name",
+          "name": "Business name",
+          "value": "Larkmoor Hotel Group",
+          "claimedValue": "Larkmoor Hotel Group",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "type_of_business",
+          "name": "Type of business",
+          "value": "Hotels",
+          "claimedValue": "Hotels",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "years_trading",
+          "name": "Years trading",
+          "value": "31",
+          "claimedValue": "31",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "number_of_employees",
+          "name": "Number of employees",
+          "value": "640",
+          "claimedValue": "640",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "number_of_locations_form",
+          "name": "Number of locations",
+          "value": "12",
+          "claimedValue": "12",
+          "source": "Application form, page 2",
+          "claimedSource": "Application form, page 2",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "number_of_locations_form_p3",
+          "name": "Number of locations",
+          "value": "12",
+          "claimedValue": "12",
+          "source": "Application form, page 3",
+          "claimedSource": "Application form, page 3",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "state_ohio",
+          "name": "State",
+          "value": "Ohio",
+          "claimedValue": "Ohio",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "total_insured_value_spreadsheet",
+          "name": "Total insured value",
+          "value": "84600000",
+          "claimedValue": "84600000",
+          "source": "Spreadsheet, row 16",
+          "claimedSource": "Spreadsheet, row 16",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "oldest_building_year",
+          "name": "The oldest building and the year it was built",
+          "value": "1966",
+          "claimedValue": "1966",
+          "source": "Spreadsheet, column D",
+          "claimedSource": "Spreadsheet, column D",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "newest_building_year",
+          "name": "The newest building",
+          "value": "2021",
+          "claimedValue": "2021",
+          "source": "Spreadsheet, column D",
+          "claimedSource": "Spreadsheet, column D",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "largest_insured_value",
+          "name": "The largest insured value of one building",
+          "value": "8900000",
+          "claimedValue": "8900000",
+          "source": "Spreadsheet, column G",
+          "claimedSource": "Spreadsheet, column G",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "buildings_have_sprinklers",
+          "name": "Whether buildings have sprinklers",
+          "value": "Yes, at every location",
+          "claimedValue": "Yes, at every location",
+          "source": "Application form, page 4",
+          "claimedSource": "Application form, page 4",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "commercial_kitchen_count",
+          "name": "How many have a commercial kitchen",
+          "value": "11",
+          "claimedValue": "11",
+          "source": "Application form, page 4",
+          "claimedSource": "Application form, page 4",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "swimming_pool_count",
+          "name": "How many have a swimming pool",
+          "value": "6",
+          "claimedValue": "6",
+          "source": "Application form, page 4",
+          "claimedSource": "Application form, page 4",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2021",
+          "name": "Claims, year by year",
+          "value": "1 Storm damage $32,000",
+          "claimedValue": "1 Storm damage $32,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2023",
+          "name": "Claims, year by year",
+          "value": "0 None $0",
+          "claimedValue": "0 None $0",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2024",
+          "name": "Claims, year by year",
+          "value": "1 Kitchen fire $168,000",
+          "claimedValue": "1 Kitchen fire $168,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2025",
+          "name": "Claims, year by year",
+          "value": "1 Guest injury $12,000",
+          "claimedValue": "1 Guest injury $12,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "total_paid_on_claims",
+          "name": "The total paid on claims",
+          "value": "$212,000",
+          "claimedValue": "$212,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "largest_claim",
+          "name": "The largest claim",
+          "value": "$168,000",
+          "claimedValue": "$168,000",
+          "source": "Claims history, page 1",
+          "claimedSource": "Claims history, page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "type_of_cover_wanted",
+          "name": "The type of cover wanted",
+          "value": "Property and general liability",
+          "claimedValue": "Property and general liability",
+          "source": "Application form, page 5",
+          "claimedSource": "Application form, page 5",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "date_cover_starts",
+          "name": "The date cover starts",
+          "value": "January 4, 2027",
+          "claimedValue": "January 4, 2027",
+          "source": "Application form, page 5",
+          "claimedSource": "Application form, page 5",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "how_long_cover_runs",
+          "name": "How long cover runs for",
+          "value": "12 months",
+          "claimedValue": "12 months",
+          "source": "Application form, page 5",
+          "claimedSource": "Application form, page 5",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "form_signed",
+          "name": "Whether the form is signed, and by whom",
+          "value": "Grace Larkin",
+          "claimedValue": "Grace Larkin",
+          "source": "Application form, page 6",
+          "claimedSource": "Application form, page 6",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_firm",
+          "name": "The broker firm",
+          "value": "Hollis Reed",
+          "claimedValue": "Hollis Reed",
+          "source": "Application form, page 6",
+          "claimedSource": "Application form, page 6",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_contact",
+          "name": "The broker contact",
+          "value": "Dan Hollis",
+          "claimedValue": "Dan Hollis",
+          "source": "Application form, page 6",
+          "claimedSource": "Application form, page 6",
+          "checked": true,
+          "why": null
+        }
+      ],
+      "counted": [
+        {
+          "id": "locations_listed",
+          "name": "Locations listed in the schedule",
+          "value": "14",
+          "source": "Spreadsheet, column B",
+          "basis": "Counted every row with an address: rows 2 to 15.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "oldest_building",
+          "name": "Oldest building",
+          "value": "412 Marlow Street, Dayton. Built 1966, so it is 60 years old.",
+          "source": "Spreadsheet, row 14",
+          "basis": "Compared the year built in every row. 2026 minus 1966 is 60.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "newest_building",
+          "name": "Newest building",
+          "value": "5 Millrace Street, Columbus. Built 2021.",
+          "source": "Spreadsheet, row 2",
+          "basis": "Compared the year built in every row.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "value_added_up",
+          "name": "Insured values added up",
+          "value": "$84,600,000",
+          "source": "Spreadsheet, column G",
+          "basis": "Added the insured value in rows 2 to 15.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "value_stated",
+          "name": "Total insured value, as the schedule states it",
+          "value": "$84,600,000",
+          "source": "Spreadsheet, row 16",
+          "basis": "Read from the total row.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "largest_building_value",
+          "name": "Largest insured value of one building",
+          "value": "$8,900,000, 1 Prospect Square, Cleveland",
+          "source": "Spreadsheet, row 5",
+          "basis": "Compared the insured value in every row.",
+          "computed": true,
+          "checked": true
+        },
+        {
+          "id": "sprinklers",
+          "name": "Buildings with sprinklers",
+          "value": "All 14",
+          "source": "Spreadsheet, column H",
+          "basis": "Counted the rows marked yes in column H.",
+          "computed": true,
+          "checked": true
+        }
+      ],
+      "email": {
+        "from": "Dan Hollis <dan@hollisreed.example>",
+        "to": "Tarnfield submissions <submissions@tarnfield.example>",
+        "subject": "New submission: Larkmoor Hotel Group",
+        "date": "Tue, 29 Dec 2026 09:12:00 -0500",
+        "body": "Hi team,\nHere's a new submission for Larkmoor Hotel Group, who run hotels in Ohio. They're looking for property and general liability cover, starting January 4.\nThe application form, the locations and the claims history are attached. Call me if you need anything else.\nDan Hollis\nHollis Reed"
+      },
+      "checkedCount": 33,
+      "notFoundCount": 0,
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "ms": 5222,
+        "usage": {
+          "input": 5177,
+          "output": 1460,
+          "cacheRead": 0
+        }
+      }
+    },
+    "problems": [
+      {
+        "id": "2.1-1",
+        "rule": "2.1",
+        "kind": "missing",
+        "title": "Claims history for 2022",
+        "what": "The claims history does not cover 2022.",
+        "detail": "The guide asks for the last five full years, 2021 to 2025. The document covers 2021, 2023, 2024, 2025.",
+        "sources": [
+          "Claims history, page 1"
+        ],
+        "foundBy": "rule"
+      },
+      {
+        "id": "2.4-2",
+        "rule": "2.4",
+        "kind": "conflicting",
+        "title": "Number of locations",
+        "what": "Application form, page 2 says 12, and Application form, page 3 says 12. The schedule lists 14.",
+        "detail": "The guide asks for the same number of locations in every document.",
+        "sources": [
+          "Application form, page 2",
+          "Application form, page 3",
+          "Spreadsheet, column B"
+        ],
+        "foundBy": "rule"
+      }
+    ],
+    "email": {
+      "invented": [],
+      "subject": "Larkmoor Hotel Group submission",
+      "body": "Hi Dan,\n\nWe are reviewing the insurance submission for Larkmoor Hotel Group and need a few details clarified.\n\n1. Please provide claims history for the year 2022, as the guide requires the last five full years from 2021 to 2025, which is mentioned in Claims history, page 1.\n\n2. Please confirm the correct number of locations, as Application form, page 2 and Application form, page 3 state 12 locations while Spreadsheet, column B lists 14.\n\nPlease send these items so we can continue our review.\n\nThanks,\nPriya Raman\nTarnfield Commercial Insurance",
+      "parts": {
+        "subject": "Larkmoor Hotel Group submission",
+        "opening": "We are reviewing the insurance submission for Larkmoor Hotel Group and need a few details clarified.",
+        "asks": [
+          {
+            "problemId": "2.1-1",
+            "ask": "Please provide claims history for the year 2022, as the guide requires the last five full years from 2021 to 2025, which is mentioned in Claims history, page 1."
+          },
+          {
+            "problemId": "2.4-2",
+            "ask": "Please confirm the correct number of locations, as Application form, page 2 and Application form, page 3 state 12 locations while Spreadsheet, column B lists 14."
+          }
+        ],
+        "closing": "Please send these items so we can continue our review."
+      },
+      "problemIds": [
+        "2.1-1",
+        "2.4-2"
+      ],
+      "missed": [],
+      "complete": true,
+      "model": "gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "ms": 1308,
+      "usage": {
+        "input": 594,
+        "output": 199,
+        "cacheRead": 0
+      }
+    }
+  },
+  "afterReply": {
+    "replyReader": {
+      "kind": "Broker's reply",
+      "kindReason": "The email from Dan Hollis answers earlier questions about a submission we already hold, providing a revised claims history and clarifying location details.",
+      "facts": [
+        {
+          "id": "claims_2021",
+          "name": "Claims in 2021",
+          "value": "1 claim, Storm damage, $32,000",
+          "claimedValue": "1 claim, Storm damage, $32,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2022",
+          "name": "Claims in 2022",
+          "value": "1 claim, Burst pipe, $47,000",
+          "claimedValue": "1 claim, Burst pipe, $47,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2023",
+          "name": "Claims in 2023",
+          "value": "0 claims, None, $0",
+          "claimedValue": "0 claims, None, $0",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2024",
+          "name": "Claims in 2024",
+          "value": "1 claim, Kitchen fire, $168,000",
+          "claimedValue": "1 claim, Kitchen fire, $168,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2025",
+          "name": "Claims in 2025",
+          "value": "1 claim, Guest injury, $12,000",
+          "claimedValue": "1 claim, Guest injury, $12,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "total_paid_claims",
+          "name": "Total paid on claims",
+          "value": "$259,000",
+          "claimedValue": "$259,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "business_name",
+          "name": "Business name",
+          "value": "Larkmoor Hotel Group",
+          "claimedValue": "Larkmoor Hotel Group",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "type_of_cover_wanted",
+          "name": "Type of cover wanted",
+          "value": "Property and general liability",
+          "claimedValue": "Property and general liability",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "date_cover_starts",
+          "name": "Date cover starts",
+          "value": "January 4",
+          "claimedValue": "January 4",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_firm",
+          "name": "Broker firm",
+          "value": "Hollis Reed",
+          "claimedValue": "Hollis Reed",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_contact",
+          "name": "Broker contact",
+          "value": "Dan Hollis",
+          "claimedValue": "Dan Hollis",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        }
+      ],
+      "readFacts": [
+        {
+          "id": "claims_2021",
+          "name": "Claims in 2021",
+          "value": "1 claim, Storm damage, $32,000",
+          "claimedValue": "1 claim, Storm damage, $32,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2022",
+          "name": "Claims in 2022",
+          "value": "1 claim, Burst pipe, $47,000",
+          "claimedValue": "1 claim, Burst pipe, $47,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2023",
+          "name": "Claims in 2023",
+          "value": "0 claims, None, $0",
+          "claimedValue": "0 claims, None, $0",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2024",
+          "name": "Claims in 2024",
+          "value": "1 claim, Kitchen fire, $168,000",
+          "claimedValue": "1 claim, Kitchen fire, $168,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "claims_2025",
+          "name": "Claims in 2025",
+          "value": "1 claim, Guest injury, $12,000",
+          "claimedValue": "1 claim, Guest injury, $12,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "total_paid_claims",
+          "name": "Total paid on claims",
+          "value": "$259,000",
+          "claimedValue": "$259,000",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "business_name",
+          "name": "Business name",
+          "value": "Larkmoor Hotel Group",
+          "claimedValue": "Larkmoor Hotel Group",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "type_of_cover_wanted",
+          "name": "Type of cover wanted",
+          "value": "Property and general liability",
+          "claimedValue": "Property and general liability",
+          "source": "Claims history (revised), page 1",
+          "claimedSource": "Claims history (revised), page 1",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "date_cover_starts",
+          "name": "Date cover starts",
+          "value": "January 4",
+          "claimedValue": "January 4",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_firm",
+          "name": "Broker firm",
+          "value": "Hollis Reed",
+          "claimedValue": "Hollis Reed",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        },
+        {
+          "id": "broker_contact",
+          "name": "Broker contact",
+          "value": "Dan Hollis",
+          "claimedValue": "Dan Hollis",
+          "source": "Covering note",
+          "claimedSource": "Covering note",
+          "checked": true,
+          "why": null
+        }
+      ],
+      "counted": [],
+      "email": {
+        "from": "Dan Hollis <dan.hollis@hollisreed.example>",
+        "to": "submissions@tarnfield.example",
+        "subject": "Re: Larkmoor Hotel Group submission",
+        "date": "Tue, 29 Dec 2026 09:14:00 -0500",
+        "body": "Hi Priya,\nThanks for coming back to me so quickly. Two things.\nThe claims history was short a year. Coldwater Mutual left 2022 out by mistake\nwhen they prepared it. I have asked them to redo it and the corrected copy is\nattached. 2022 had one claim, a burst pipe at the Toledo hotel, settled at\n$47,000. That takes the five year total to four claims and $259,000.\nOn the locations, fourteen is right. The application form was filled in before\nLarkmoor took on 412 Marlow Street in Dayton and 7 Harbour Row in Sandusky.\nThe schedule I sent is the current one. Apologies for the confusion.\nCover is still needed for January 4, so anything you can do on timing would be\nappreciated.\nBest,\nDan Hollis\nHollis Reed"
+      },
+      "checkedCount": 11,
+      "notFoundCount": 0,
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "ms": 7569,
+        "usage": {
+          "input": 1228,
+          "output": 702,
+          "cacheRead": 0
+        }
+      }
+    },
+    "corrections": [
+      {
+        "id": "number_of_locations_form",
+        "name": "Number of locations",
+        "source": "Application form, page 2",
+        "was": "12",
+        "now": "14",
+        "by": "Priya Raman",
+        "why": "Dan confirmed fourteen. The form was filled in before two hotels were added."
+      },
+      {
+        "id": "number_of_locations_form_p3",
+        "name": "Number of locations",
+        "source": "Application form, page 3",
+        "was": "12",
+        "now": "14",
+        "by": "Priya Raman",
+        "why": "Dan confirmed fourteen. The form was filled in before two hotels were added."
+      }
+    ],
+    "approvedFacts": [
+      {
+        "id": "locations_listed",
+        "name": "Locations listed in the schedule",
+        "value": "14",
+        "source": "Spreadsheet, column B",
+        "basis": "Counted every row with an address: rows 2 to 15.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "oldest_building",
+        "name": "Oldest building",
+        "value": "412 Marlow Street, Dayton. Built 1966, so it is 60 years old.",
+        "source": "Spreadsheet, row 14",
+        "basis": "Compared the year built in every row. 2026 minus 1966 is 60.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "newest_building",
+        "name": "Newest building",
+        "value": "5 Millrace Street, Columbus. Built 2021.",
+        "source": "Spreadsheet, row 2",
+        "basis": "Compared the year built in every row.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "value_added_up",
+        "name": "Insured values added up",
+        "value": "$84,600,000",
+        "source": "Spreadsheet, column G",
+        "basis": "Added the insured value in rows 2 to 15.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "value_stated",
+        "name": "Total insured value, as the schedule states it",
+        "value": "$84,600,000",
+        "source": "Spreadsheet, row 16",
+        "basis": "Read from the total row.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "largest_building_value",
+        "name": "Largest insured value of one building",
+        "value": "$8,900,000, 1 Prospect Square, Cleveland",
+        "source": "Spreadsheet, row 5",
+        "basis": "Compared the insured value in every row.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "sprinklers",
+        "name": "Buildings with sprinklers",
+        "value": "All 14",
+        "source": "Spreadsheet, column H",
+        "basis": "Counted the rows marked yes in column H.",
+        "computed": true,
+        "checked": true
+      },
+      {
+        "id": "business_name",
+        "name": "Business name",
+        "value": "Larkmoor Hotel Group",
+        "claimedValue": "Larkmoor Hotel Group",
+        "source": "Application form, page 2",
+        "claimedSource": "Application form, page 2",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "type_of_business",
+        "name": "Type of business",
+        "value": "Hotels",
+        "claimedValue": "Hotels",
+        "source": "Application form, page 2",
+        "claimedSource": "Application form, page 2",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "years_trading",
+        "name": "Years trading",
+        "value": "31",
+        "claimedValue": "31",
+        "source": "Application form, page 2",
+        "claimedSource": "Application form, page 2",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "number_of_employees",
+        "name": "Number of employees",
+        "value": "640",
+        "claimedValue": "640",
+        "source": "Application form, page 2",
+        "claimedSource": "Application form, page 2",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "number_of_locations_form",
+        "name": "Number of locations",
+        "value": "14",
+        "claimedValue": "12",
+        "source": "Application form, page 2",
+        "claimedSource": "Application form, page 2",
+        "checked": true,
+        "why": null,
+        "corrected": true,
+        "wasValue": "12"
+      },
+      {
+        "id": "number_of_locations_form_p3",
+        "name": "Number of locations",
+        "value": "14",
+        "claimedValue": "12",
+        "source": "Application form, page 3",
+        "claimedSource": "Application form, page 3",
+        "checked": true,
+        "why": null,
+        "corrected": true,
+        "wasValue": "12"
+      },
+      {
+        "id": "state_ohio",
+        "name": "State",
+        "value": "Ohio",
+        "claimedValue": "Ohio",
+        "source": "Covering note",
+        "claimedSource": "Covering note",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "total_insured_value_spreadsheet",
+        "name": "Total insured value",
+        "value": "84600000",
+        "claimedValue": "84600000",
+        "source": "Spreadsheet, row 16",
+        "claimedSource": "Spreadsheet, row 16",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "oldest_building_year",
+        "name": "The oldest building and the year it was built",
+        "value": "1966",
+        "claimedValue": "1966",
+        "source": "Spreadsheet, column D",
+        "claimedSource": "Spreadsheet, column D",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "newest_building_year",
+        "name": "The newest building",
+        "value": "2021",
+        "claimedValue": "2021",
+        "source": "Spreadsheet, column D",
+        "claimedSource": "Spreadsheet, column D",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "largest_insured_value",
+        "name": "The largest insured value of one building",
+        "value": "8900000",
+        "claimedValue": "8900000",
+        "source": "Spreadsheet, column G",
+        "claimedSource": "Spreadsheet, column G",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "buildings_have_sprinklers",
+        "name": "Whether buildings have sprinklers",
+        "value": "Yes, at every location",
+        "claimedValue": "Yes, at every location",
+        "source": "Application form, page 4",
+        "claimedSource": "Application form, page 4",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "commercial_kitchen_count",
+        "name": "How many have a commercial kitchen",
+        "value": "11",
+        "claimedValue": "11",
+        "source": "Application form, page 4",
+        "claimedSource": "Application form, page 4",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "swimming_pool_count",
+        "name": "How many have a swimming pool",
+        "value": "6",
+        "claimedValue": "6",
+        "source": "Application form, page 4",
+        "claimedSource": "Application form, page 4",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "claims_2021",
+        "name": "Claims, year by year",
+        "value": "1 Storm damage $32,000",
+        "claimedValue": "1 Storm damage $32,000",
+        "source": "Claims history, page 1",
+        "claimedSource": "Claims history, page 1",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "claims_2023",
+        "name": "Claims, year by year",
+        "value": "0 None $0",
+        "claimedValue": "0 None $0",
+        "source": "Claims history, page 1",
+        "claimedSource": "Claims history, page 1",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "claims_2024",
+        "name": "Claims, year by year",
+        "value": "1 Kitchen fire $168,000",
+        "claimedValue": "1 Kitchen fire $168,000",
+        "source": "Claims history, page 1",
+        "claimedSource": "Claims history, page 1",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "claims_2025",
+        "name": "Claims, year by year",
+        "value": "1 Guest injury $12,000",
+        "claimedValue": "1 Guest injury $12,000",
+        "source": "Claims history, page 1",
+        "claimedSource": "Claims history, page 1",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "total_paid_on_claims",
+        "name": "The total paid on claims",
+        "value": "$212,000",
+        "claimedValue": "$212,000",
+        "source": "Claims history, page 1",
+        "claimedSource": "Claims history, page 1",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "largest_claim",
+        "name": "The largest claim",
+        "value": "$168,000",
+        "claimedValue": "$168,000",
+        "source": "Claims history, page 1",
+        "claimedSource": "Claims history, page 1",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "type_of_cover_wanted",
+        "name": "The type of cover wanted",
+        "value": "Property and general liability",
+        "claimedValue": "Property and general liability",
+        "source": "Application form, page 5",
+        "claimedSource": "Application form, page 5",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "date_cover_starts",
+        "name": "The date cover starts",
+        "value": "January 4, 2027",
+        "claimedValue": "January 4, 2027",
+        "source": "Application form, page 5",
+        "claimedSource": "Application form, page 5",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "how_long_cover_runs",
+        "name": "How long cover runs for",
+        "value": "12 months",
+        "claimedValue": "12 months",
+        "source": "Application form, page 5",
+        "claimedSource": "Application form, page 5",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "form_signed",
+        "name": "Whether the form is signed, and by whom",
+        "value": "Grace Larkin",
+        "claimedValue": "Grace Larkin",
+        "source": "Application form, page 6",
+        "claimedSource": "Application form, page 6",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "broker_firm",
+        "name": "The broker firm",
+        "value": "Hollis Reed",
+        "claimedValue": "Hollis Reed",
+        "source": "Application form, page 6",
+        "claimedSource": "Application form, page 6",
+        "checked": true,
+        "why": null
+      },
+      {
+        "id": "broker_contact",
+        "name": "The broker contact",
+        "value": "Dan Hollis",
+        "claimedValue": "Dan Hollis",
+        "source": "Application form, page 6",
+        "claimedSource": "Application form, page 6",
+        "checked": true,
+        "why": null
+      }
+    ],
+    "remaining": [],
+    "ruleCheck": {
+      "rules": [
+        {
+          "id": "1.1",
+          "text": "Hotels, bakeries, offices, shops, clinics, gyms and light warehouses.",
+          "verdict": "inside",
+          "why": "The type of business is Hotels according to the application form.",
+          "source": "Appetite guide, page 1",
+          "computed": false
+        },
+        {
+          "id": "1.2",
+          "text": "Locations in Ohio, Indiana, Michigan, Kentucky and Pennsylvania.",
+          "verdict": "inside",
+          "why": "The state is Ohio according to the covering note.",
+          "source": "Appetite guide, page 1",
+          "basis": "Every location is in ohio, which the rule allows.",
+          "computed": true,
+          "agentAgreed": true
+        },
+        {
+          "id": "1.3",
+          "text": "Total insured value up to $150 million for one business.",
+          "verdict": "inside",
+          "why": "The total insured value is $84,600,000 according to the spreadsheet.",
+          "source": "Appetite guide, page 1",
+          "basis": "The insured values add up to $84,600,000. The rule allows $150,000,000.",
+          "computed": true,
+          "agentAgreed": true
+        },
+        {
+          "id": "2.1",
+          "text": "Claims history for the last five full years. Each year must be shown, even if there were no claims.",
+          "verdict": "inside",
+          "why": "The facts list some claims but do not state whether the history covers all five full years.",
+          "source": "Appetite guide, page 1",
+          "basis": "The documents cover 2021, 2022, 2023, 2024, 2025, which is every year the rule asks for.",
+          "computed": true,
+          "agentAgreed": false,
+          "agentSaid": "can't tell"
+        },
+        {
+          "id": "2.2",
+          "text": "A signed application form.",
+          "verdict": "inside",
+          "why": "The application form is signed by Grace Larkin.",
+          "source": "Appetite guide, page 1",
+          "computed": false
+        },
+        {
+          "id": "2.3",
+          "text": "A schedule that gives the address, year built and insured value of every location.",
+          "verdict": "inside",
+          "why": "The facts state there is a schedule with certain information, but do not confirm it includes the address, year built, and insured value for every location.",
+          "source": "Appetite guide, page 1",
+          "basis": "All 14 rows give an address, a year built and an insured value.",
+          "computed": true,
+          "agentAgreed": false,
+          "agentSaid": "can't tell"
+        },
+        {
+          "id": "2.4",
+          "text": "The number of locations must be the same in every document.",
+          "verdict": "inside",
+          "why": "The application form lists 14 locations in two places and the spreadsheet lists 14 locations.",
+          "source": "Appetite guide, page 1",
+          "basis": "Every document gives 14.",
+          "computed": true,
+          "agentAgreed": true
+        },
+        {
+          "id": "3.1",
+          "text": "No more than 6 claims in the last five full years.",
+          "verdict": "inside",
+          "why": "The facts list a total of 3 claims.",
+          "source": "Appetite guide, page 1",
+          "basis": "4 claims across the 5 years the document covers. The rule allows 6.",
+          "computed": true,
+          "agentAgreed": true
+        },
+        {
+          "id": "3.2",
+          "text": "No more than $1 million paid in total over the last five full years.",
+          "verdict": "inside",
+          "why": "The total paid on claims is $212,000.",
+          "source": "Appetite guide, page 1",
+          "basis": "$259,000 paid across the 5 years the document covers. The rule allows $1,000,000.",
+          "computed": true,
+          "agentAgreed": true
+        },
+        {
+          "id": "4.1",
+          "text": "Every building must be in use.",
+          "verdict": "can't tell",
+          "why": "The facts do not state whether every building is in use.",
+          "source": "Appetite guide, page 2",
+          "computed": false
+        },
+        {
+          "id": "4.2",
+          "text": "Buildings up to 60 years old. A building that is exactly 60 is accepted. Age is the current year minus the year built.",
+          "verdict": "on the limit",
+          "why": "The oldest building was built in 1966, making it 60 years old in 2026.",
+          "source": "Appetite guide, page 2",
+          "basis": "The oldest building we know the age of, 412 Marlow Street, Dayton, was built in 1966, so it is 60. The rule allows 60.",
+          "computed": true,
+          "agentAgreed": true
+        },
+        {
+          "id": "4.3",
+          "text": "Sprinklers are needed in any building with ovens or a commercial kitchen.",
+          "verdict": "inside",
+          "why": "Buildings have sprinklers at every location while 11 have commercial kitchens.",
+          "source": "Appetite guide, page 2",
+          "computed": false
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "ms": 3376,
+      "usage": {
+        "input": 1549,
+        "output": 1024,
+        "cacheRead": 0
+      }
+    },
+    "brief": {
+      "keyFacts": [
+        {
+          "name": "Total insured value",
+          "value": "84600000",
+          "source": "Spreadsheet, row 16",
+          "fromFacts": true
+        },
+        {
+          "name": "Oldest Building Age",
+          "value": "Built 1966, so it is 60 years old",
+          "source": "Spreadsheet, row 14",
+          "fromFacts": false
+        },
+        {
+          "name": "Total Claims Paid",
+          "value": "$212,000",
+          "source": "Claims history, page 1",
+          "fromFacts": false
+        }
+      ],
+      "suggestion": "refer",
+      "reason": "Rule 4.1 cannot be told because the documents do not state whether every building is in use, and Rule 4.2 is on the limit as the oldest building is exactly 60 years old.",
+      "notSure": [
+        {
+          "about": "Building occupancy and use",
+          "why": "The facts do not state whether 412 Marlow Street, Dayton, or any other specific location is currently in use."
+        },
+        {
+          "about": "Condition of the 60-year-old building",
+          "why": "Age by itself does not say whether 412 Marlow Street, Dayton, is a risk today. The facts do not give a recent structural survey or maintenance history."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "ms": 1619,
+      "usage": {
+        "input": 1710,
+        "output": 336,
+        "cacheRead": 0
+      }
+    },
+    "label": {
+      "label": "Difficult",
+      "reasons": [
+        "On a limit"
+      ]
+    }
+  }
+}
